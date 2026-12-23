@@ -1,0 +1,25 @@
+# Photo credits
+
+The Services and About pages use stock photography under the [Unsplash License](https://unsplash.com/license).
+
+- A small white folding carton on a white surface. [Egor Komarov on Unsplash](https://unsplash.com/photos/a-closed-white-cardboard-box-on-a-white-surface-73rC6UnE4Ko)
+- Stacked cardboard shipping cartons with a fragile label. [Heng Chiu on Unsplash](https://unsplash.com/photos/cardboard-shipping-boxes-with-fragile-label-HU6HVMsr4N4)
+- Printed documents beside medicine blister packs. [De An Sun on Unsplash](https://unsplash.com/photos/documents-and-empty-medication-blister-packs-zLEJN4t9tXk)
+- Small medicine vials with printed labels. [Julia Taubitz on Unsplash](https://unsplash.com/photos/vials-of-medication-with-labels-and-without-labels-rJs8hi3CP0U)
+- Printed restaurant menus on clipboards. [Arisa Chattasa on Unsplash](https://unsplash.com/photos/restaurant-menus-on-clipboards-close-up-0LaBRkmH4fM)
+- Two pizzas served on cardboard boxes. [Kristina Bratko on Unsplash](https://unsplash.com/photos/two-pizzas-on-boxes-nP11TkjxJ7s)
+- A decorated cake in a bakery box. [Cody Chan on Unsplash](https://unsplash.com/photos/a-happy-new-year-cake-in-a-box-5sAYkaYXrsk)
+- Cookies arranged in a cardboard box. [Jonathan Cooper on Unsplash](https://unsplash.com/photos/brown-cardboard-box-with-brown-cookies--ny6zSOKRbo)
+- Close-up of printed paper tags. [Maccy on Unsplash](https://unsplash.com/photos/paper-tag-lot-close-up-photography-hzdGHKpxSxU)
+- A blue file folder beside a tablet. [Elen Sher on Unsplash](https://unsplash.com/photos/a-persons-hand-on-a-blue-folder-next-to-a-tablet-inNU_Y--VOc)
+- A clinician writing on a printed form. [Vitaly Gariev on Unsplash](https://unsplash.com/photos/doctor-writing-on-clipboard-in-office-xDNwySMfR5I)
+- A stack of business cards on a table. [Rombo on Unsplash](https://unsplash.com/photos/a-pile-of-business-cards-sitting-on-top-of-a-table-tvoobQ8Qxbw)
+- Two sheets of stationery laid out on a light surface. [Mediamodifier on Unsplash](https://unsplash.com/photos/two-blank-paper-sheets-on-a-white-background-ZZah4APmFjU)
+- Coloured envelopes and a pencil on a white surface. [Cht Gsml on Unsplash](https://unsplash.com/photos/colored-envelopes-and-a-pencil-on-a-white-surface-itPIK24mz9A)
+- A notepad and pencil beside a calculator. [Cht Gsml on Unsplash](https://unsplash.com/photos/calculator-and-notepad-with-pencil-on-white-surface-8IXVKMfCGOo)
+- An open product catalog beside sandals and earrings. [S O C I A L . C U T on Unsplash](https://unsplash.com/photos/sandals-and-earrings-placed-next-to-opened-catalog-5RR6r6X3zxY)
+- A stack of folded brochures and pamphlets. [Lola Waligora-Thomas on Unsplash](https://unsplash.com/photos/folded-brochures-and-pamphlets-stacked-together-FaIwAogR7eE)
+- Paper moving through a printing press. [Bank Phrom on Unsplash](https://unsplash.com/photos/printing-machine-Tzm3Oyu_6sk)
+- A machine cutting a sheet of paper. [Geri Sakti on Unsplash](https://unsplash.com/photos/a-machine-that-is-cutting-a-sheet-of-paper-g9_KP2fvFII)
+- A fan deck of coloured paper swatches. [Mika Baumeister on Unsplash](https://unsplash.com/photos/color-fan-deck-with-paper-swatches-PtabTe6iJ_8)
+- A finished carton with a printed label. [Sticker it on Unsplash](https://unsplash.com/photos/a-box-with-a-label-on-it-E_dvFxEX9XU)
